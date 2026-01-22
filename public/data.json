@@ -1,0 +1,40 @@
+{
+  "sections": [
+    {
+      "id": 1,
+      "title": "Introducción a React",
+      "content": "React es una biblioteca de JavaScript creada por Facebook para construir interfaces de usuario. Su principal característica es que es declarativo, lo que hace que el código sea más predecible y fácil de depurar. React actualiza y renderiza de manera eficiente los componentes correctos cuando los datos cambian.",
+      "image": "/img/logoReact.png"
+    },
+    {
+      "id": 2,
+      "title": "Sintaxis JSX",
+      "content": "JSX es una extensión de sintaxis para JavaScript que se parece mucho a HTML. React lo utiliza para describir cómo debería ser la interfaz de usuario (UI). Aunque parece HTML, por debajo se convierte en llamadas a funciones de JavaScript estándar. Te permite poner la lógica de renderizado junto con la lógica de la UI.",
+      "image": "/img/sintaxis.png"
+    },
+    {
+      "id": 3,
+      "title": "Componentes",
+      "content": "Los componentes permiten separar la interfaz de usuario en piezas independientes, reutilizables y pensar en cada pieza de forma aislada. Conceptualmente, los componentes son como funciones de JavaScript: aceptan entradas arbitrarias (llamadas 'props') y devuelven elementos de React que describen lo que debe aparecer en la pantalla.",
+      "image": "/img/componentes.png"
+    },
+    {
+      "id": 4,
+      "title": "Props (Propiedades)",
+      "content": "Las 'props' (abreviatura de propiedades) son la forma en que pasamos información de un componente padre a un componente hijo. Son de solo lectura, lo que significa que un componente hijo no debe modificar las props que recibe, asegurando así un flujo de datos unidireccional y predecible.",
+      "image": "/img/props.png"
+    },
+    {
+      "id": 5,
+      "title": "Estado (useState)",
+      "content": "El estado es una estructura de datos que empieza con un valor por defecto cuando un Componente se monta. Puede cambiar con el tiempo, generalmente debido a eventos del usuario (clics, escritura). El Hook 'useState' permite añadir estado local a los componentes funcionales.",
+      "image": "/img/estado.png"
+    },
+    {
+      "id": 6,
+      "title": "Efectos (useEffect)",
+      "content": "El Hook useEffect te permite llevar a cabo efectos secundarios en componentes funcionales. Se usa para operaciones como la petición de datos (fetch), suscripciones o modificar el DOM manualmente. Es similar a componentDidMount, componentDidUpdate y componentWillUnmount combinados.",
+      "image": "/img/efectos.png"
+    }
+  ]
+}

@@ -1,23 +1,35 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState, useEffect } from 'react';
+import MenuNavegacion from './Components/MenuNavegacion';
+import ContenidoAyuda from './Components/ContenidoAyuda';
+import './App.css'; 
 
 function App() {
+  const [secciones, setSecciones] = useState([]);
+  const [seccionActual, setSeccionActual] = useState(null);
+
+  useEffect(() => {
+    fetch('/data.json')
+      .then(respuesta => respuesta.json())
+      .then(datos => {
+        setSecciones(datos.sections);
+        
+        //Poner el primero por defecto
+        if (datos.sections && datos.sections.length > 0) {
+           setSeccionActual(datos.sections[0]); 
+        }
+      });
+  }, []);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="contenedor-app">
+      {/* Menú lateral */}
+      <MenuNavegacion 
+        lista={secciones} 
+        onClick={setSeccionActual} 
+      />
+      
+      {/* Contenido principal */}
+      <ContenidoAyuda info={seccionActual} />
     </div>
   );
 }
