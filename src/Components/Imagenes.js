@@ -1,7 +1,8 @@
 import React from 'react';
 
 function Imagenes({ src, alt }) {
-  if (!src) return null; // Si no hay imagen, no renderiza nada
+
+  if (!src) return null; // Si no hay imagen, no muestra nada
 
   // Verificamos si la ruta de la imagen contiene "logo.svg"
   const esLogoReact = src.includes('logoReact.png');

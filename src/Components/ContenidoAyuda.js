@@ -1,15 +1,19 @@
 import React from 'react';
 import ImageDisplay from './Imagenes';
 
-function ContenidoAyuda({ info }) {
-  
+function ContenidoAyuda({ seccionActual }) {
+
+  if (!seccionActual) {
+    return <div className="contenido"><p>Cargando información...</p></div>;
+  }
+
   return (
     <div className="contenido">
-      <h1>{info.title}</h1>
-      <p>{info.content}</p>
-      
-      {/* Componente reutilizable para la imagen */}
-      <ImageDisplay src={info.image} alt={info.title} />
+      <h1>{seccionActual.title}</h1>
+      <p>{seccionActual.content}</p>
+
+      <ImageDisplay src={seccionActual.image} alt={seccionActual.title} />
+
     </div>
   );
 }

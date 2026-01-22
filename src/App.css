@@ -6,7 +6,7 @@
 
 .barra-lateral {
   width: 280px;
-  background-color: #20232a; 
+  background-color: #20232a;
   color: white;
   padding: 25px;
   display: flex;
@@ -14,9 +14,9 @@
 }
 
 .barra-lateral h2 {
-  color: #61dafb; 
+  color: #61dafb;
   font-size: 2.2rem;
-  border-bottom: 2px solid #444; 
+  border-bottom: 2px solid #444;
   padding-bottom: 15px;
   margin-top: 0;
 }
@@ -36,29 +36,29 @@
   color: #bbb;
   font-size: 18px;
   cursor: pointer;
-  border-radius: 6px; 
-  transition: 0.3s; 
+  border-radius: 6px;
+  transition: 0.3s;
 }
 
 .barra-lateral button:hover {
-  background-color: #373c49; 
-  color: white; 
+  background-color: #373c49;
+  color: white;
 }
 
 .contenido {
-  flex: 1; 
+  flex: 1;
   padding: 50px 80px;
 }
 
-.contenido h1{
+.contenido h1 {
   color: #20232a;
   font-size: 2.5rem;
   margin-bottom: 20px;
 }
 
-.contenido p{
-  font-size: 1.1rem; 
-  line-height: 1.8; 
+.contenido p {
+  font-size: 1.1rem;
+  line-height: 1.8;
   color: #444;
   max-width: 90%;
   text-align: justify;
@@ -71,24 +71,25 @@
   padding: 10px;
   background-color: white;
   border-radius: 10px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
   border: 1px solid #eee;
   display: block;
-  width: fit-content; 
+  width: fit-content;
   max-width: 80%;
 }
 
-.contenedor-imagen img{
+.contenedor-imagen img {
   max-width: 100%;
   height: auto;
   display: block;
-  border-radius: 8px ;
+  border-radius: 8px;
 }
 
 @keyframes rotacion-react {
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
@@ -96,13 +97,14 @@
 
 /* Clase específica para el logo */
 .logo-giratorio {
-  animation: rotacion-react 20s linear infinite; /* 20s es la velocidad estándar, linear para que sea constante */
-  max-width: 100%;
+  animation: rotacion-react 20s linear infinite;
+  width: 280px;
+  height: auto;
 }
 
 .contenedor-imagen.sin-estilo {
-  background-color: transparent; 
-  box-shadow: none;              
-  border: none;                 
-  padding: 0;                    
+  background-color: transparent;
+  box-shadow: none;
+  border: none;
+  padding: 0;
 }

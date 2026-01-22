@@ -1,6 +1,8 @@
 import React from 'react';
 
-function MenuNavegacion({ lista, onClick }) {
+function MenuNavegacion({ lista, setSeccionActual }) {
+
+
   return (
     <nav className="barra-lateral">
       <h2>Documentación</h2>
@@ -8,7 +10,7 @@ function MenuNavegacion({ lista, onClick }) {
         {/* Recorremos la lista que nos manda App.js */}
         {lista.map((tema) => (
           <li key={tema.id}>
-            <button onClick={() => onClick(tema)}>
+            <button onClick={() => setSeccionActual(tema)}>
               {tema.title}
             </button>
           </li>
